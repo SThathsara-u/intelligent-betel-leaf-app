@@ -1,24 +1,53 @@
+<div align="center">
+
 # Intelligent Betel Leaf Management App
 
-A Flutter application for the R62-IT-062 research project. It integrates offline ONNX models for betel-leaf disease detection, insect detection, quality grading, and yield prediction.
+**A Flutter mobile app that uses on-device AI models to help betel farmers detect diseases and pests, grade leaf quality and predict yield, even without an internet connection.**
 
-## Run
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge)
+![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge)
+![ONNX](https://img.shields.io/badge/ONNX_Runtime-005CED?style=for-the-badge)
 
-1. Install Flutter and a supported platform toolchain.
-2. Run `flutter pub get`.
-3. Run `flutter test` and `flutter run`.
+</div>
 
-The model assets are declared in `pubspec.yaml` and loaded locally by the inference services under `lib/services`.
+---
+
+## Overview
+
+This app is part of our final-year research project **R62-IT-062 – Intelligent Betel Leaf Management System** at SLIIT. Betel farmers in Sri Lanka often lose income to leaf diseases, pests and inconsistent quality grading. The app puts four machine learning models directly on the phone, so farmers can check their crop in the field without relying on mobile data.
+
+## Features
+
+| Module | What it does |
+|---|---|
+| Disease detection | Identifies common betel leaf diseases from a photo |
+| Pest detection | Detects insect damage on leaves |
+| Quality grading | Grades leaves to support fair pricing |
+| Yield prediction | Estimates expected harvest |
+
+All models run **offline** using ONNX Runtime and are bundled with the app.
+
+## Tech Stack
+
+- Flutter and Dart
+- ONNX Runtime for on-device inference
+- Model training notebooks (Python, Jupyter)
 
 ## Getting Started
 
-This project is a starting point for a Flutter application.
+```bash
+flutter pub get
+flutter test
+flutter run
+```
 
-A few resources to get you started if this is your first Flutter project:
+Model files are listed in `pubspec.yaml` and loaded by the services in `lib/services/`.
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+## Related
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+- Research website: [betel-ai-research-website](https://github.com/SThathsara-u/betel-ai-research-website)
+
+## Author
+
+**Saveen Thathsara**, member of the R62-IT-062 research group, SLIIT
+[GitHub](https://github.com/SThathsara-u) · [LinkedIn](https://www.linkedin.com/in/saveen-thathsara-715a5b21a)
